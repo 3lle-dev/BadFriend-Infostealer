@@ -1,15 +1,17 @@
 # BadFriend Infostealer👹
-A Powershell infostealer that uses Discord to exfiltrate sensitive Data.
+A PowerShell proof of concept that shows how an infostealer collects data from a Windows session and sends it out through Discord. Built for research, education and authorised testing.
+
+📖 **How it works, its limits and how to detect it:** [lucasquintao.it/badfriend](https://lucasquintao.it/badfriend/)
 
 ![finalThumbnail](https://github.com/user-attachments/assets/3103b146-27a2-418c-8034-c165793fd091)
 
 
 ## Overview👀
-This tool was created using Powershell and uses various methods to exfiltrate data.
+This tool is written in PowerShell and uses various methods to exfiltrate data.
 Currently, it can exfiltrate the following information:
 
 - Wi-Fi credentials
-- Chromium based browsers credentials(to decrypt them, use `decrypt.py`)
+- Credentials stored in Chromium-based browsers (to decrypt them, use `decrypt.py`)
 - Browsing history
 - Cookies
 
@@ -35,5 +37,5 @@ This tool is provided strictly for **educational and research purposes**. I am n
 
 💬 **Join the community!** Have questions or want to chat? Join my Discord server: [Join here](https://discord.com/invite/ZRf5PJYGMk)
 
-## To-do👷🏽‍♂️
-- Currently, when the tool exfiltrate the cookies, it opens the browsers for some seconds to make an API call and then it closes them. You can set the flag `--headless` when you want to open a browser with Powershell which would be useful to achieve complete stealthy, but I can't call the method `Network.getAllCookies` when that mode is enable. Any ideas?💡
+## Known limitations
+- When the tool collects the cookies, it opens the browser for a few seconds to make an API call and then closes it, so the activity is visible to the user.
